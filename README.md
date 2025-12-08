@@ -144,6 +144,10 @@ uv run python beeai_framework_starter/agent_workflow.py
 
 For additional examples to try, check out the examples directory of BeeAI framework for Python repository [here](https://github.com/i-am-bee/beeai-framework/blob/main/python/examples).
 
+## 📚 Additional guides
+
+- [OpenAI Vector Store + FastMCP Connector Guide](docs/vector-store-mcp-connector.md): build a hosted Vector Store, expose it via a FastMCP server, and register it as a ChatGPT Connector.
+
 ## Development
 
 If you are developing with this repository as a base, or updating this template, see additional information in [./DEVELOP.md].
